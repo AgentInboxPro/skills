@@ -19,7 +19,7 @@ To add a skill later, add one row to the index and one `<details>` block under S
 <details open>
 <summary><strong>Weekly AI Usage Projection</strong></summary>
 
-Two-panel weekly charts. The left panel is usage since the last reset. The right panel is the whole week budget: even pace, safe pace, and either extra room or a note that projection starts after 24 hours of data.
+Two-panel weekly charts. The left panel is usage since the last reset. The right panel is the whole week budget: even pace, safe pace, and red dead time, blue extra room, or a note that projection starts after 24 hours of data.
 
 **Grok Bot.** 77.0% used, 22h extra.
 
@@ -28,6 +28,10 @@ Two-panel weekly charts. The left panel is usage since the last reset. The right
 **Claude.** 51.0% used, 1.2d extra.
 
 ![Claude weekly usage chart: 51.0% used, 1.2d extra](skills/weekly-ai-usage-projection/assets/claude-usage.png)
+
+**Claude, dead time.** 26.0% used a day in at 25.3%/day, which runs out Friday and leaves 3.1d dead time before reset.
+
+![Claude weekly usage chart: 26.0% used, 3.1d dead time](skills/weekly-ai-usage-projection/assets/claude-dead-time-usage.png)
 
 **ChatGPT / Codex.** 2.0% used, under the 24h projection gate.
 
